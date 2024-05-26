@@ -5,7 +5,7 @@
 <details>
   <summary>Semana 2</summary>
   
-  - [E1 - Plan de Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/E1-%E2%80%90-Plan-de-an%C3%A1lisis-de-capacidad)
+  - [E1 - Plan de Análisis de capacidad](https://github.com/CristianAAV/Video-MGMT-IDRL/wiki/E1-‐-Plan-de-análisis-de-capacidad)
 </details>
 
 <details>
