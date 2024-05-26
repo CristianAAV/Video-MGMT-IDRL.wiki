@@ -2,10 +2,10 @@
 
 ## Integrantes:
 
-- Juan Camilo Vallejos
-- Emerson Chaparro
-- Cristian Arias
-- Óscar Iván Manco
+- Juan Camilo Vallejos - [juanca-uniandes](https://github.com/juanca-uniandes)
+- Emerson Chaparro - [echaparroa-uniandes](https://github.com/echaparroa-uniandes)
+- Cristian Arias - [CristianAAV](https://github.com/CristianAAV)
+- Óscar Iván Manco - [oscarMancoR](https://github.com/oscarMancoR)
 
 ### Equipo 23
 
