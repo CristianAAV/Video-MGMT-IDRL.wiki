@@ -11,7 +11,7 @@
 <details>
   <summary>Semana 3</summary>
 
-  - [E2 - G23 - Análisis de capacidad](https://github.com/juanca-uniandes/idrl/wiki/E2-%E2%80%90-G23-%E2%80%90Ana%CC%81lisis-de-capacidad)
+  - [E2 - G23 - Análisis de capacidad](https://github.com/CristianAAV/Video-MGMT-IDRL/wiki/E2-‐-G23-‐Análisis-de-capacidad)
 </details>
 
 <details>
